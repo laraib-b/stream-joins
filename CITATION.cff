@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: stream-joins
+message: If you use this software, please cite the original MESHJOIN / R-MESHJOIN papers and this repository.
+type: software
+authors:
+  - family-names: Butt
+    given-names: Laraib
+version: 0.1.0
+license: MIT
